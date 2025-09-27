@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Portfolio • Ziad Sherif</title>
+    <meta name="description" content="Portfolio of a Web, Mobile, Python, and Discord.js Developer with 3 years experience." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','ui-sans-serif','system-ui'] } } } };
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-black text-gray-100 font-sans">
+    <header class="site-header border-b border-white/10">
+        <nav class="nav w-[min(1100px,92%)] mx-auto flex items-center justify-between py-3">
+            <a class="logo text-xl" href="#home">Ziad Sherif</a>
+            <button class="nav-toggle md:hidden inline-flex items-center justify-center border border-white/10 rounded px-2 py-1" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <ul class="nav-links hidden md:flex gap-4">
+                <li><a class="hover:underline" href="#home">Home</a></li>
+                <li><a class="hover:underline" href="#experience">Experience</a></li>
+                <li><a class="hover:underline" href="#skills">Skills</a></li>
+                <li><a class="hover:underline" href="#projects">Projects</a></li>
+                <li><a class="hover:underline" href="#contact">Contact</a></li>
+                <li><a class="hover:underline" href="discord.html">Discord Bots</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home" class="content">
+        <section class="hero relative reveal in">
+
+            <div class="hero-inner grid gap-4 md:grid-cols-[1.2fr_0.8fr] w-[min(1100px,92%)] mx-auto">
+                <div class="hero-content glass p-6 hover-lift" data-depth="0.02">
+                    <p class="eyebrow tracking-wide text-gray-300">Available for freelance</p>
+                    <h1 class="title text-5xl md:text-6xl font-extrabold mt-2">I'm <span class="accent text-white">Ziad Sherif</span></h1>
+                    <p class="subtitle text-gray-400 mt-2">Web Developer · Mobile App Developer · Python Developer · Discord.js Developer · Data Analyst</p>
+                    <p class="experience mt-1">Experience: <strong>3+ years</strong></p>
+                    <div class="cta-group inline-flex gap-3 mt-4">
+                        <a href="#projects" class="btn primary glow shine inline-block px-4 py-2 rounded border border-white/10 bg-white text-black">View Projects</a>
+                        <a href="#contact" class="btn glass-btn shine inline-block px-4 py-2 rounded border border-white/10 bg-white/5">Contact Me</a>
+                    </div>
+                </div>
+                <aside class="hero-aside glass p-6 hover-lift">
+                    <ul class="quick grid gap-2">
+                        <li class="flex items-center justify-between gap-3"><span class="text-gray-400">Location</span><strong>Remote / Worldwide</strong></li>
+                        <li class="flex items-center justify-between gap-3"><span class="text-gray-400">Roles</span><strong>Web • Mobile • Python • Discord.js • Data Analyst</strong></li>
+                        <li class="flex items-center justify-between gap-3"><span class="text-gray-400">Response</span><strong>~24 hours</strong></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience reveal">
+            <div class="container w-[min(1100px,92%)] mx-auto">
+                <h2 class="text-2xl font-semibold mb-4">Experience</h2>
+                <ol class="timeline">
+                    <li>
+                        <div class="time text-gray-400 mb-2">2022 — Present</div>
+                        <div class="item glass p-4 hover-lift reveal delay-1">
+                            <h3 class="font-semibold">Full‑Stack Developer</h3>
+                            <p class="text-gray-400">Delivered web/mobile apps, Python automations, and Discord bots for clients.</p>
+                            <ul class="bullets list-disc pl-5 mt-2 grid gap-1 reveal delay-2">
+                                <li>Built responsive web apps and REST/GraphQL APIs</li>
+                                <li>Published React Native apps with OTA updates</li>
+                                <li>Automated workflows and moderation with Discord.js</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills reveal">
+            <div class="container w-[min(1100px,92%)] mx-auto">
+                <h2 class="text-2xl font-semibold mb-4">Skills</h2>
+                <div class="skill-grid grid md:grid-cols-4 gap-3">
+                    <div class="card p-4 hover-lift reveal delay-1"><h3 class="font-semibold mb-1">Web</h3><p class="text-gray-400">HTML, CSS, TypeScript, React, Next.js, REST, GraphQL</p></div>
+                    <div class="card p-4 hover-lift reveal delay-2"><h3 class="font-semibold mb-1">Mobile</h3><p class="text-gray-400">React Native, Expo, Android, iOS</p></div>
+                    <div class="card p-4 hover-lift reveal delay-3"><h3 class="font-semibold mb-1">Python</h3><p class="text-gray-400">FastAPI, automation, scraping, scripts</p></div>
+                    <div class="card p-4 hover-lift reveal delay-3"><h3 class="font-semibold mb-1">Discord.js</h3><p class="text-gray-400">Slash commands, events, moderation</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects reveal">
+            <div class="container w-[min(1100px,92%)] mx-auto">
+                <h2 class="text-2xl font-semibold mb-4">Projects</h2>
+                <div class="projects-grid grid md:grid-cols-3 gap-3">
+                    <article class="project-card hover-lift reveal delay-1">
+                        <div class="project-thumb">
+                            <img src="./static/Projectone.png" alt="Exotic One Showroom thumbnail" />
+                            <span class="thumb-title">Exotic One Showroom</span>
+                        </div>
+                        <div class="project-body p-4">
+                            <h3 class="font-semibold mb-1">Exotic One Showroom</h3>
+                            <p class="text-gray-400">The Exotic One Showroom is a website that allows users to view and get quotes and estimates for their vehicles.</p>
+                        </div>
+                        <div class="project-meta flex items-center gap-2 mt-3 p-4 pt-0">
+                            <span class="tag">React</span>
+                            <span class="tag">Node</span>
+
+                            <a class="link ml-auto underline" href="https://exoticone-eg.firebaseapp.com/" target="_blank" rel="noopener">Live</a>
+                        </div>
+                    </article>
+                    <article class="project-card hover-lift reveal delay-2">
+                        <div class="project-thumb">
+                            <img src="./static/Projecttwo.png" alt="Kalimat Bookstore thumbnail" />
+                            <span class="thumb-title">Kalimat Bookstore</span>
+                        </div>
+                        <div class="project-body p-4">
+                            <h3 class="font-semibold mb-1">Kalimat Bookstore</h3>
+                            <p class="text-gray-400">E-commerce website</p>
+                        </div>
+                        <div class="project-meta flex items-center gap-2 mt-3 p-4 pt-0">
+                            <span class="tag">WordPress</span>
+                            <a class="link ml-auto underline" href="https://kalimatstore.com" target="_blank" rel="noopener">Live</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card hover-lift reveal delay-3">
+                        <div class="project-thumb">
+                            <img src="https://images.unsplash.com/photo-1488229297570-58520851e868?q=80&w=1200&auto=format&fit=crop" alt="Udacity project thumbnail" />
+                            <span class="thumb-title">Udacity DS Project</span>
+                        </div>
+                        <div class="project-body p-4">
+                            <h3 class="font-semibold mb-1">Udacity Level3 First Term Project</h3>
+                            <p class="text-gray-400">This project is part of the Udacity Data Science program (Term 1 Final Project). It explores a European soccer dataset containing detailed statistics on matches, teams, players, and betting odds across multiple seasons. The goal is to analyze trends in team and player performance using data wrangling, exploratory data analysis (EDA), and visualization.</p>
+                        </div>
+                        <div class="project-meta flex items-center gap-2 mt-3 p-4 pt-0">
+                            <span class="tag">Jupyter Notebook</span>
+
+                            <a class="link ml-auto underline" href="https://github.com/ZiadSherifNabil/SoccerDatasetProjectUdacityLevel3" target="_blank" rel="noopener">Repo</a>
+                        </div>
+                    </article>
+                    <article class="project-card hover-lift reveal delay-4">
+                        <div class="project-thumb">
+                            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=1200&auto=format&fit=crop" alt="Diwan analysis thumbnail" />
+                            <span class="thumb-title">Diwan Search Analysis</span>
+                        </div>
+                        <div class="project-body p-4">
+                            <h3 class="font-semibold mb-1">Diwan Bookstore - Product Search Analysis                            </h3>
+                            <p class="text-gray-400">The Product Search Analysis project is designed to analyze customer search behavior at Diwan Bookstore. The goal is to identify frequently searched but unavailable books, peak search hours, and branch performance in stock availability. These insights help optimize inventory management and improve customer satisfaction.
+
+                            </p>
+                        </div>
+                        <div class="project-meta flex items-center gap-2 mt-3 p-4 pt-0">
+                            <span class="tag">Html</span>
+                            <span class="tag">Jupyter Notebook</span>
+
+                            <a class="link ml-auto underline" href="https://github.com/ZiadSherifNabil/Product_Search_Analysis" target="_blank" rel="noopener">Repo</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card hover-lift reveal delay-5">
+                        <div class="project-thumb">
+                            <img src="https://rrh-dev.web.app/PFP.png" alt="Diwan analysis thumbnail" />
+                            <span class="thumb-title">RRH Portfolio</span>
+                        </div>
+                        <div class="project-body p-4">
+                            <h3 class="font-semibold mb-1">RRH Portfolio</h3>
+                            <p class="text-gray-400">Portfolio for roblox developer.
+
+                            </p>
+                        </div>
+                        <div class="project-meta flex items-center gap-2 mt-3 p-4 pt-0">
+                            <span class="tag">Html</span>
+
+                            <a class="link ml-auto underline" href="https://rrh-dev.web.app/" target="_blank" rel="noopener">Link</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact reveal">
+            <div class="container w-[min(1100px,92%)] mx-auto">
+                <h2 class="text-2xl font-semibold mb-4">Contact</h2>
+                <p class="text-gray-400">Interested in working together? Reach out through any of the links below.</p>
+                <ul class="contact-list grid gap-2 mt-3">
+                    <li><a class="hover:underline" href="mailto:ziadsherifnabil@gmail.com">ziadsherifnabil@gmail.com</a></li>
+                    <li><a class="hover:underline" href="https://github.com/ZiadSherifNabil" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a class="hover:underline" href="https://discord.com/users/1386174401149665411" target="_blank" rel="noopener">Discord</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer border-t border-white/10 py-4 text-gray-400">
+        <div class="container footer-inner w-[min(1100px,92%)] mx-auto flex items-center justify-between">
+            <span>© <span id="year"></span> Ziad Sherif</span>
+            <a href="#home" class="back-to-top hover:underline">Top ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
